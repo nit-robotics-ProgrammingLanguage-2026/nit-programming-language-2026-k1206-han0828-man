@@ -1,0 +1,13 @@
+schema: "classroom50/repo-config/v1"
+classroom: "nit-programming-language-2026"
+assignment: "k1206"
+secret: "nmm2dsr0"
+owner:
+  username: "han0828-man"
+  id: 334769845
+  accepted_at: "2026-12-21T11:37:48Z"
+source:
+  owner: "nit-robotics-ProgrammingLanguage-2026"
+  owner_id: 326343566
+  repo: "template-task1206-hash_open_address"
+  branch: "main"
